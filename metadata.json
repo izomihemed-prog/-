@@ -1,0 +1,6 @@
+{
+  "name": "إعلانات سوريا - Syria Classifieds",
+  "description": "منصة الإعلانات المبوبة الأولى في سوريا لبيع وشراء السيارات، العقارات، الإلكترونيات، مستلزمات الطاقة الشمسية، والوظائف في كافة المحافظات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
